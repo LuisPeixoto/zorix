@@ -1282,7 +1282,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d045de693cb712d0b22c6a64be5b953f67b3ce00ab5ad3dd5d8b441886ab8e1a"
 dependencies = [
  "quote",
- "syn 3.0.10",
+ "syn 2.0.119",
 ]
 
 [[package]]
@@ -6186,7 +6186,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "32497e9a4c7b38532efcdebeef879707aa9f794296a4f0244f6f69e9bc8574bd"
 dependencies = [
  "fastrand",
- "getrandom 0.3.4",
+ "getrandom 0.4.3",
  "once_cell",
  "rustix",
  "windows-sys 0.52.0",
@@ -8346,7 +8346,7 @@ dependencies = [
  "async-trait",
  "clap",
  "futures-util",
- "getrandom 0.3.4",
+ "getrandom 0.4.3",
  "parking_lot",
  "rpassword",
  "rusqlite",
@@ -8527,7 +8527,7 @@ dependencies = [
  "base64 0.22.1",
  "bytes",
  "futures-util",
- "getrandom 0.3.4",
+ "getrandom 0.4.3",
  "jsonschema",
  "landlock",
  "libc",
@@ -8604,7 +8604,7 @@ name = "zorix-oauth"
 version = "0.17.0"
 dependencies = [
  "base64 0.22.1",
- "getrandom 0.3.4",
+ "getrandom 0.4.3",
  "reqwest",
  "rustls",
  "serde",
@@ -8763,7 +8763,7 @@ version = "0.17.0"
 dependencies = [
  "async-trait",
  "axum",
- "getrandom 0.3.4",
+ "getrandom 0.4.3",
  "hmac 0.12.1",
  "jiff",
  "parking_lot",
