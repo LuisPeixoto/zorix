@@ -8286,7 +8286,7 @@ name = "zorix-agents"
 version = "0.17.0"
 dependencies = [
  "async-trait",
- "base64 0.22.1",
+ "base64 0.23.1",
  "flate2",
  "futures-util",
  "jsonschema",
@@ -8379,7 +8379,7 @@ dependencies = [
 name = "zorix-connect"
 version = "0.17.0"
 dependencies = [
- "base64 0.22.1",
+ "base64 0.23.1",
  "dirs 6.0.0",
  "parking_lot",
  "reqwest",
@@ -8419,7 +8419,7 @@ dependencies = [
 name = "zorix-desktop"
 version = "0.17.0"
 dependencies = [
- "base64 0.22.1",
+ "base64 0.23.1",
  "futures-util",
  "parking_lot",
  "serde",
@@ -8491,7 +8491,7 @@ name = "zorix-integrations"
 version = "0.17.0"
 dependencies = [
  "async-trait",
- "base64 0.22.1",
+ "base64 0.23.1",
  "futures-util",
  "hmac 0.12.1",
  "parking_lot",
@@ -8524,7 +8524,7 @@ name = "zorix-mcp"
 version = "0.17.0"
 dependencies = [
  "async-trait",
- "base64 0.22.1",
+ "base64 0.23.1",
  "bytes",
  "futures-util",
  "getrandom 0.3.4",
@@ -8603,7 +8603,7 @@ dependencies = [
 name = "zorix-oauth"
 version = "0.17.0"
 dependencies = [
- "base64 0.22.1",
+ "base64 0.23.1",
  "getrandom 0.3.4",
  "reqwest",
  "rustls",

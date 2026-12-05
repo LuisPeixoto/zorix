@@ -40,7 +40,7 @@ zorix-workforce.workspace = true
 futures-util.workspace = true
 parking_lot.workspace = true
 serde.workspace = true
-base64 = "0.22"
+base64 = "0.23"
 serde_json.workspace = true
 tauri = { version = "2", features = [] }
 tauri-plugin-dialog = "2"
